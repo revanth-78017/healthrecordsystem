@@ -423,3 +423,5 @@ make build
 
 This project is for educational purposes as part of a CI/CD demonstration.
 
+#   C I / C D   P i p e l i n e   A c t i v a t e d  
+ 
